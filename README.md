@@ -1,5 +1,7 @@
 # ui-customization
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/ui-customization&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/ui-customization&ref=main&action=edit) [![Deploy with Hanzo](https://hanzo.app/badges/deploy-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/ui-customization&ref=main&action=deploy)
+
 The first Hanzo Base-native Go service binary, and the architectural reference
 for the console tRPC→ZAP migration. It serves the **UiCustomization** capability
 (UI branding, hrefs, default model adapters, visible product modules) that the
