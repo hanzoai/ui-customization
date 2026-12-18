@@ -6,10 +6,10 @@ import (
 	"testing"
 	"time"
 
-	basetests "github.com/hanzoai/base/tests"
-	luxlog "github.com/luxfi/log"
-	zaplib "github.com/luxfi/zap"
-	zcap "github.com/zap-proto/go/cap"
+	basetests "hanzo.ai/base/tests"
+	luxlog "lux.network/log"
+	zaplib "lux.network/zap"
+	zcap "zap-proto.io/go/cap"
 
 	"github.com/hanzoai/ui-customization/server"
 )

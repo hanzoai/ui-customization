@@ -2,7 +2,7 @@
 //
 // Wire model — three concentric, decoupled layers (values, not places):
 //
-//  1. Transport: github.com/luxfi/zap Node. Frames are length-prefixed,
+//  1. Transport: lux.network/zap Node. Frames are length-prefixed,
 //     request/response-correlated, and routed by msgType = flags>>8. This
 //     service owns MsgTypeRouterBase (200), disjoint from Base's generic
 //     ORM plugin (100–103). One TCP listener, port 9999.
@@ -27,7 +27,7 @@ package server
 import (
 	"fmt"
 
-	zaplib "github.com/luxfi/zap"
+	zaplib "lux.network/zap"
 )
 
 // MsgTypeRouterBase is this service's ZAP message-type slot. Base's generic

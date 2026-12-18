@@ -15,7 +15,7 @@ import (
 	"strings"
 	"time"
 
-	zaplib "github.com/luxfi/zap"
+	zaplib "lux.network/zap"
 
 	"github.com/hanzoai/ui-customization/server"
 )

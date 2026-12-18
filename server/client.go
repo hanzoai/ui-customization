@@ -7,8 +7,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	zaplib "github.com/luxfi/zap"
-	zcap "github.com/zap-proto/go/cap"
+	zaplib "lux.network/zap"
+	zcap "zap-proto.io/go/cap"
 
 	gen "github.com/hanzoai/ui-customization/gen"
 )

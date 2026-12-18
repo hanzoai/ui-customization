@@ -7,10 +7,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/hanzoai/base/core"
-	luxlog "github.com/luxfi/log"
-	zaplib "github.com/luxfi/zap"
-	zcap "github.com/zap-proto/go/cap"
+	"hanzo.ai/base/core"
+	luxlog "lux.network/log"
+	zaplib "lux.network/zap"
+	zcap "zap-proto.io/go/cap"
 
 	gen "github.com/hanzoai/ui-customization/gen"
 )

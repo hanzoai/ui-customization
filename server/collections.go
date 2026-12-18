@@ -3,8 +3,8 @@ package server
 import (
 	"os"
 
-	"github.com/hanzoai/base/core"
-	"github.com/hanzoai/base/tools/hook"
+	"hanzo.ai/base/core"
+	"hanzo.ai/base/tools/hook"
 )
 
 // CollectionName is the single Base collection backing UiCustomization data.
